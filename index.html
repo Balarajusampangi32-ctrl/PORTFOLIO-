@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Balaraju Sampangi's cybersecurity portfolio — security operations, threat detection, digital forensics and security automation projects.">
+  <meta name="theme-color" content="#08111d">
+  <title>Balaraju Sampangi | Cybersecurity Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Balaraju Sampangi home"><span class="brand-mark">BS<span>.</span></span><span class="brand-name">SECURITY<span> / PORTFOLIO</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#competitions">Competitions</a><a href="#learning">Learning</a><a href="#contact" class="nav-contact">Contact <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> CYBERSECURITY ENTHUSIAST <span class="eyebrow-line"></span> UK</div>
+        <h1>Balaraju<br><span class="text-gradient">Sampangi.</span></h1>
+        <p class="hero-lead">Understanding threats.<br><span>Building security.</span></p>
+        <p class="hero-description">I explore how security incidents happen, how analysts uncover them, and how practical tools can make investigations more effective.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my projects <span>↘</span></a>
+          <a class="button button-ghost" href="#contact">Get in touch <span>↗</span></a>
+        </div>
+        <div class="social-inline">
+          <a href="#" class="profile-placeholder" data-placeholder="GitHub profile">GitHub <span>↗</span></a>
+          <a href="#" class="profile-placeholder" data-placeholder="LinkedIn profile">LinkedIn <span>↗</span></a>
+          <span class="social-note">Replace with your profile links</span>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-core"><div class="core-shield">⌑</div><span>SECURITY<br>IN PRACTICE</span><i></i></div>
+        <div class="float-card card-top"><span class="mini-dot green"></span><div><small>FOCUS AREA</small><strong>Threat Detection</strong></div></div>
+        <div class="float-card card-bottom"><span class="mini-icon">⌘</span><div><small>CURRENTLY BUILDING</small><strong>Security Automation</strong></div></div>
+        <div class="visual-coordinate">51°30' N&nbsp; / &nbsp;SECURITY LAB</div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span class="mono">01 — 08</span></div>
+    </section>
+
+    <section class="intro-strip">
+      <div class="section-wrap strip-inner"><span class="mono">MY APPROACH</span><p>Curiosity → Hands-on practice → Investigation → <strong>Evidence-led learning.</strong></p></div>
+    </section>
+
+    <section class="section-wrap section-block" id="about">
+      <div class="section-heading reveal"><div><span class="section-index">01 / THE PERSON BEHIND THE PROJECTS</span><h2>More than a<br><span class="text-gradient">toolkit.</span></h2></div><p class="section-summary">A practical learner interested in the thinking behind security operations — not just the tools on the screen.</p></div>
+      <div class="about-grid">
+        <div class="about-main reveal"><div class="terminal-window">
+          <div class="terminal-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>whoami — profile.txt</span><span class="terminal-lock">● PRIVATE LAB</span></div>
+          <div class="terminal-body"><p><span class="prompt">balaraju@portfolio:~$</span> cat introduction.txt</p>
+            <p class="terminal-output">I am an aspiring cybersecurity professional drawn to Security Operations, threat detection and digital forensics.</p>
+            <p class="terminal-output">I enjoy learning by doing: investigating suspicious activity, exploring security logs, testing ideas in hands-on labs and documenting what I discover.</p>
+            <p class="terminal-output">My current focus is strengthening my skills in security monitoring, incident investigation and security automation.</p>
+            <p><span class="prompt">balaraju@portfolio:~$</span> <span class="cursor">▌</span></p>
+          </div>
+        </div></div>
+        <div class="about-side reveal"><div class="focus-card"><span class="card-kicker">AREAS I’M EXPLORING</span><div class="focus-list"><span><b>01</b> Security Operations</span><span><b>02</b> Threat Detection</span><span><b>03</b> Digital Forensics</span><span><b>04</b> Security Automation</span></div></div><div class="goal-card"><span class="card-kicker">DIRECTION</span><h3>From hands-on practice to real-world impact.</h3><p>Working towards an entry-level SOC Analyst, Cybersecurity Analyst or Security Operations role.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block projects-section" id="projects">
+      <div class="section-heading reveal"><div><span class="section-index">02 / SELECTED WORK</span><h2>Built to investigate.<br><span class="text-gradient">Made to understand.</span></h2></div><p class="section-summary">A closer look at practical security work, from analysing suspicious emails to building a small detection environment and automating IOC enrichment.</p></div>
+      <div class="project-toolbar reveal"><span class="mono">PROJECT ARCHIVE <b> / 03</b></span><span class="toolbar-hint">SELECT A PROJECT TO EXPLORE <span>↘</span></span></div>
+      <div class="project-grid">
+        <article class="project-card project-featured reveal" data-project="phishing" tabindex="0" role="button" aria-label="View Phishing Email Investigation project">
+          <div class="project-art art-phishing"><div class="art-label">CASE FILE <span>01</span></div><div class="mail-graphic"><div class="mail-top"><span></span><span></span><span></span></div><div class="mail-lines"><i></i><i></i><i></i></div><div class="warning-mark">!</div></div><div class="art-footer mono">EMAIL ANALYSIS / IOC REVIEW</div></div>
+          <div class="project-card-content"><div class="project-meta"><span>THREAT INVESTIGATION</span><span>01 / 03</span></div><h3>Phishing Email<br>Investigation & IOC Analysis</h3><p>Following the evidence trail in a simulated suspicious email — from header analysis to a documented verdict.</p><div class="tag-row"><span>Email headers</span><span>VirusTotal</span><span>CyberChef</span></div><button class="text-link" type="button">Explore case study <span>↗</span></button></div>
+        </article>
+        <article class="project-card reveal" data-project="soc" tabindex="0" role="button" aria-label="View Home SOC Lab project">
+          <div class="project-art art-soc"><div class="art-label">LAB BUILD <span>02</span></div><div class="monitor-graphic"><div class="monitor-head"><i></i><i></i><i></i><span>SECURITY EVENTS</span></div><div class="monitor-content"><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="chart-line"></div><div class="log-lines"><i></i><i></i><i></i></div></div></div><div class="art-footer mono">LOGS / DETECTION / TRIAGE</div></div>
+          <div class="project-card-content"><div class="project-meta"><span>SECURITY MONITORING</span><span>02 / 03</span></div><h3>Building a Mini SOC Lab</h3><p>A small Windows-based environment to generate, collect and investigate security events.</p><div class="tag-row"><span>Sysmon</span><span>Splunk</span><span>PowerShell</span></div><button class="text-link" type="button">Explore case study <span>↗</span></button></div>
+        </article>
+        <article class="project-card reveal" data-project="ioc" tabindex="0" role="button" aria-label="View Python IOC Enrichment Tool project">
+          <div class="project-art art-code"><div class="art-label">AUTOMATION <span>03</span></div><div class="code-graphic"><div><span class="code-purple">def</span> <span class="code-green">enrich_ioc</span>(indicator):</div><div>&nbsp;&nbsp;response = api.lookup(indicator)</div><div>&nbsp;&nbsp;<span class="code-purple">return</span> parse(response)</div><div class="code-cursor">_</div></div><div class="art-footer mono">PYTHON / REST API / JSON</div></div>
+          <div class="project-card-content"><div class="project-meta"><span>SECURITY AUTOMATION</span><span>03 / 03</span></div><h3>Python IOC<br>Enrichment Tool</h3><p>A proof-of-concept script to look up indicators and present threat intelligence in an analyst-friendly format.</p><div class="tag-row"><span>Python</span><span>REST APIs</span><span>VirusTotal</span></div><button class="text-link" type="button">Explore case study <span>↗</span></button></div>
+        </article>
+      </div>
+      <p class="evidence-note"><span class="status-dot"></span> Evidence links are intentionally marked as placeholders until the corresponding files or repositories are published.</p>
+    </section>
+
+    <section class="section-wrap section-block" id="competitions">
+      <div class="section-heading reveal"><div><span class="section-index">03 / TESTING MY SKILLS</span><h2>Cybersecurity<br><span class="text-gradient">competitions.</span></h2></div><p class="section-summary">CTFs, challenges and collaborative events are valuable ways to practise problem-solving under constraints.</p></div>
+      <div class="empty-state reveal"><div class="empty-icon">⌁</div><div><span class="card-kicker">COMPETITION LOG</span><h3>More challenges to document.</h3><p>No competition names or verified placements were included in the supplied profile. Add each event here when you have the details and evidence.</p><span class="placeholder-pill">AWAITING VERIFIED DETAILS</span></div></div>
+    </section>
+
+    <section class="section-wrap section-block learning-section" id="learning">
+      <div class="section-heading reveal"><div><span class="section-index">04 / LEARN BY DOING</span><h2>Practical learning<br><span class="text-gradient">in progress.</span></h2></div><p class="section-summary">Hands-on rooms and labs are presented separately from formal certifications — practice matters, but it is not a certification.</p></div>
+      <div class="learning-grid">
+        <div class="learning-card thm-card reveal"><div class="learning-top"><div class="thm-mark">THM<span>•</span></div><span class="live-label"><i></i> HANDS-ON LEARNING</span></div><h3>TryHackMe</h3><p>Using guided rooms and practical exercises to reinforce security concepts through doing.</p><div class="room-count"><strong>—</strong><span>rooms completed<br><small>Exact count not provided</small></span></div><div class="covered-areas"><span>SOC fundamentals</span><span>Networking</span><span>Linux</span><span>Windows</span><span>Web security</span><span>Digital forensics</span><span>Threat detection</span></div><div class="evidence-links"><span class="card-kicker">LEARNING EVIDENCE</span><a href="#" class="placeholder-link" data-placeholder="TryHackMe profile">TryHackMe profile <span>↗</span></a><a href="#" class="placeholder-link" data-placeholder="Selected room write-ups">Selected room write-ups <span>↗</span></a><a href="#" class="placeholder-link" data-placeholder="Challenge screenshots">Challenge screenshots <span>↗</span></a></div></div>
+        <div class="learning-note reveal"><span class="card-kicker">LEARNING PHILOSOPHY</span><div class="big-quote">“</div><h3>Understand it.<br>Practise it.<br>Explain it.</h3><p>I use hands-on labs to turn theoretical concepts into repeatable skills — and document the process so the learning is clear and reviewable.</p><div class="note-rule"></div><span class="mono">PRACTICE → REFLECTION → PROGRESS</span></div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block cert-section" id="certifications">
+      <div class="section-heading reveal"><div><span class="section-index">05 / FOUNDATIONS</span><h2>Certification &<br><span class="text-gradient">structured learning.</span></h2></div><p class="section-summary">A supporting part of the journey. The emphasis of this portfolio remains on practical projects and demonstrable work.</p></div>
+      <article class="cert-card reveal"><div class="cert-icon">C<span>↗</span></div><div class="cert-content"><div class="project-meta"><span>FOUNDATIONAL CERTIFICATION</span><span>CISCO</span></div><h3>Introduction to Cybersecurity</h3><p class="cert-why">Completed to build a structured foundation across key cybersecurity concepts and validate my understanding through a recognised learning programme.</p><div class="tag-row"><span>Network security</span><span>Threats & vulnerabilities</span><span>Security operations</span><span>Incident response</span><span>Risk management</span></div></div><div class="cert-evidence"><span class="card-kicker">CREDENTIAL</span><a href="#" class="placeholder-link" data-placeholder="Cisco certificate">Certificate link <span>↗</span></a><small>Replace with certificate URL</small></div></article>
+    </section>
+
+    <section class="section-wrap section-block" id="achievements">
+      <div class="section-heading reveal"><div><span class="section-index">06 / CONTRIBUTION</span><h2>Achievements &<br><span class="text-gradient">community.</span></h2></div><p class="section-summary">A space for contributions that demonstrate initiative, collaboration and positive impact beyond individual projects.</p></div>
+      <div class="community-panel reveal"><div class="community-symbol">✳</div><div><span class="card-kicker">BUILDING THIS RECORD</span><h3>Make the impact visible.</h3><p>No awards, volunteering, mentoring, talks or community contributions were specified in the profile. This section is ready for genuine accomplishments — with a short description of the contribution and its impact.</p></div><span class="placeholder-pill">DETAILS TO ADD</span></div>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="section-wrap contact-inner">
+      <div class="contact-copy reveal"><span class="section-index">07 / LET’S CONNECT</span><h2>Good security<br>starts with<br><span class="text-gradient">good questions.</span></h2><p>Interested in security operations, threat detection or practical cybersecurity projects? I'd be glad to connect.</p></div>
+      <div class="contact-panel reveal"><span class="card-kicker">CONTACT & PROFILES</span><a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="contact-link">GitHub <span>↗</span></a><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="contact-link">LinkedIn <span>↗</span></a><a href="#" class="contact-link profile-placeholder" data-placeholder="email address">Email <span>↗</span></a><p class="contact-hint">Update the profile URLs and email address in <code>index.html</code> before publishing.</p></div>
+    </div></section>
+  </main>
+
+  <footer class="site-footer"><div class="section-wrap footer-inner"><a class="brand" href="#home"><span class="brand-mark">BS<span>.</span></span><span class="brand-name">BALARAJU SAMPANGI</span></a><span class="footer-note">A personal cybersecurity project hub.</span><span class="mono">© <span id="year"></span> / BUILT WITH CURIOSITY</span></div></footer>
+
+  <div class="modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close-modal></div><div class="modal-panel"><button class="modal-close" id="modalClose" aria-label="Close project details">×</button><div class="modal-scroll"><div class="modal-kicker" id="modalKicker"></div><h2 id="modalTitle"></h2><p class="modal-intro" id="modalIntro"></p><div class="modal-content" id="modalContent"></div></div></div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
